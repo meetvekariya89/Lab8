@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marwadi University</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      scroll-behavior: smooth;
+      background-color: #fdfdfd;
+      color: #333;
+    }
+    .navbar-custom {
+      background: linear-gradient(90deg, #a8edea, #fed6e3);
+    }
+    .navbar-brand, .nav-link {
+      color: #333 !important;
+      font-weight: 500;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #007bff !important;
+    }
+    .section-heading {
+      margin-bottom: 1.5rem;
+      font-weight: bold;
+      color: #333;
+    }
+    .gradient-bg {
+      background: linear-gradient(135deg, #f6f8ff, #e0f7fa);
+      color: #333;
+    }
+    .gradient-card {
+      background: linear-gradient(45deg, #d4fc79, #96e6a1);
+      color: #333;
+    }
+    .footer {
+      background: linear-gradient(90deg, #f0f0f0, #e0e0e0);
+      color: #555;
+      padding: 1rem 0;
+    }
+    .list-group-item {
+      background-color: transparent;
+      border: none;
+      color: #444;
+    }
+    .btn-outline-primary, .btn-outline-success, .btn-outline-danger, .btn-outline-warning {
+      background-color: #ffffff;
+    }
+    .gallery-item img {
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Marwadi University</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+          <li class="nav-item"><a class="nav-link" href="#mission">Mission</a></li>
+          <li class="nav-item"><a class="nav-link" href="#psos">PSOs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#recruiters">Recruiters</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Vision Section -->
+  <section id="vision" class="py-5 gradient-bg text-center">
+    <div class="container">
+      <h2 class="section-heading">Vision</h2>
+      <p>To impart quality technical education through research, innovation and teamwork to create professionally superior and ethically strong manpower.</p>
+    </div>
+  </section>
+
+  <!-- Mission Section -->
+  <section id="mission" class="py-5 bg-white text-center">
+    <div class="container">
+      <h2 class="section-heading">Mission</h2>
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item">Provide ICT enabled teaching and learning environment.</li>
+        <li class="list-group-item">Enable students to become digital age literates and professionals.</li>
+        <li class="list-group-item">Provide knowledge and skills to succeed as engineers and entrepreneurs.</li>
+        <li class="list-group-item">Prepare graduates for lifelong learning and ethical challenges.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Program Specific Outcomes -->
+  <section id="psos" class="py-5 gradient-bg text-center">
+    <div class="container">
+      <h2 class="section-heading">Program Specific Outcomes (PSOs)</h2>
+      <ul class="list-group list-group-flush text-start mx-auto" style="max-width:800px;">
+        <li class="list-group-item">PSO1: Demonstrate skills and competence in the analysis, design and development of computer-based systems addressing industrial and social issues.</li>
+        <li class="list-group-item">PSO2: Tackle future technological challenges in areas like security, AR, IoT, etc.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Courses Offered -->
+  <section id="courses" class="py-5 text-center bg-white">
+    <div class="container">
+      <h2 class="section-heading">Courses Offered</h2>
+      <div class="row g-3 justify-content-center">
+        <div class="col-md-3"><button class="btn btn-outline-primary w-100">B.Tech - CSE</button></div>
+        <div class="col-md-3"><button class="btn btn-outline-success w-100">B.Tech - AI/ML</button></div>
+        <div class="col-md-3"><button class="btn btn-outline-danger w-100">M.Tech - Cyber Security</button></div>
+        <div class="col-md-3"><button class="btn btn-outline-warning w-100">PhD - Computer Engineering</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image Gallery -->
+  <section id="gallery" class="py-5 gradient-bg text-center">
+    <div class="container">
+      <h2 class="section-heading">Image Gallery of Events</h2>
+      <div class="row g-3 justify-content-center">
+        <div class="col-auto">
+          <img src="1.jpeg" height="140" width="200">
+        </div>
+        <div class="col-auto">
+          <img src="2.jpeg" height="140" width="200">
+        </div>
+        <div class="col-auto">
+          <img src="3.jpeg" height="140" width="200">
+        </div>
+        <div class="col-auto">
+          <img src="4.jpeg" height="140" width="200">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top Recruiters -->
+  <section id="recruiters" class="py-5 bg-white text-center">
+    <div class="container">
+      <h2 class="section-heading">Top Recruiters</h2>
+      <div class="row g-3 justify-content-center">
+        <div class="col-auto">
+          <img src="a.jpeg" height="140" width="200">
+        </div>
+        <div class="col-auto">
+          <img src="b.jpeg" height="140" width="200">
+        </div>
+        <div class="col-auto">
+          <img src="c.jpeg" height="140" width="200">
+        </div>
+        <div class="col-auto">
+          <img src="d.jpeg" height="140" width="200">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer text-center">
+    <div class="container">
+      ©️ 2025 Marwadi University. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
